@@ -1,0 +1,7 @@
+symbol,ltp,changepct,contribution,symbolInfo
+ADANIPORTS,1915.2,2.55,8.81,"{'symbol': 'ADANIPORTS', 'instrumentToken': 15083, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+TRENT,3442.3,3.53,7.5,"{'symbol': 'TRENT', 'instrumentToken': 1964, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+BAJAJ-AUTO,10302.0,0.66,1.91,"{'symbol': 'BAJAJ-AUTO', 'instrumentToken': 16669, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+HINDALCO,915.0,0.52,1.73,"{'symbol': 'HINDALCO', 'instrumentToken': 1363, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+EICHERMOT,8104.0,0.42,1.01,"{'symbol': 'EICHERMOT', 'instrumentToken': 910, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+MAXHEALTH,1040.7,0.57,0.96,"{'symbol': 'MAXHEALTH', 'instrumentToken': 22377, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
