@@ -1,0 +1,13 @@
+symbol,ltp,changepct,contribution,symbolInfo
+INFY,1115.0,1.47,12.33,"{'symbol': 'INFY', 'instrumentToken': 1594, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+BHARTIARTL,2016.9,0.72,9.39,"{'symbol': 'BHARTIARTL', 'instrumentToken': 10604, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+TITAN,4742.0,1.7,7.73,"{'symbol': 'TITAN', 'instrumentToken': 3506, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+BEL,426.15,1.66,5.54,"{'symbol': 'BEL', 'instrumentToken': 383, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+M&M,3484.6,0.65,4.19,"{'symbol': 'M&M', 'instrumentToken': 2031, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+TRENT,3235.0,1.22,2.57,"{'symbol': 'TRENT', 'instrumentToken': 1964, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+MARUTI,13639.0,0.46,1.75,"{'symbol': 'MARUTI', 'instrumentToken': 10999, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+KOTAKBANK,522.0,0.22,1.65,"{'symbol': 'KOTAKBANK', 'instrumentToken': 1922, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+ASIANPAINT,2550.0,0.52,1.38,"{'symbol': 'ASIANPAINT', 'instrumentToken': 236, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+HCLTECH,1451.7,0.39,1.24,"{'symbol': 'HCLTECH', 'instrumentToken': 7229, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+BAJAJ-AUTO,10380.0,0.28,0.81,"{'symbol': 'BAJAJ-AUTO', 'instrumentToken': 16669, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+POWERGRID,266.7,0.11,0.32,"{'symbol': 'POWERGRID', 'instrumentToken': 14977, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
