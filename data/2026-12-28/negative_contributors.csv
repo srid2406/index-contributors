@@ -1,0 +1,12 @@
+symbol,ltp,changepct,contribution,symbolInfo
+HDFCBANK,857.55,-0.26,-6.85,"{'symbol': 'HDFCBANK', 'instrumentToken': 1333, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+SHRIRAMFIN,862.0,-1.18,-3.99,"{'symbol': 'SHRIRAMFIN', 'instrumentToken': 4306, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+ADANIENT,2263.5,-1.02,-2.46,"{'symbol': 'ADANIENT', 'instrumentToken': 25, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+MARUTI,13150.0,-0.61,-2.35,"{'symbol': 'MARUTI', 'instrumentToken': 10999, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+BSE,4222.5,-0.67,-2.06,"{'symbol': 'BSE', 'instrumentToken': 19585, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+TATACONSUM,1124.8,-1.33,-2.02,"{'symbol': 'TATACONSUM', 'instrumentToken': 3432, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+BAJAJ-AUTO,10340.0,-0.43,-1.26,"{'symbol': 'BAJAJ-AUTO', 'instrumentToken': 16669, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+HINDALCO,918.0,-0.17,-0.56,"{'symbol': 'HINDALCO', 'instrumentToken': 1363, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+SBILIFE,1734.5,-0.29,-0.54,"{'symbol': 'SBILIFE', 'instrumentToken': 21808, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+INDIGO,5293.0,-0.13,-0.36,"{'symbol': 'INDIGO', 'instrumentToken': 11195, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
+TMPV,249.6,-0.06,-0.09,"{'symbol': 'TMPV', 'instrumentToken': 3456, 'exchange': 'NSE', 'exchangeSegment': 'CASH'}"
